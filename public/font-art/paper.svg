@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="111" y1="13" x2="1480" y2="997" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F3EB"/>
+      <stop offset=".52" stop-color="#F8F7F1"/>
+      <stop offset="1" stop-color="#E4E7DF"/>
+    </linearGradient>
+    <filter id="pressed" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".83" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .13"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <path fill="url(#wash)" d="M0 0h1600v1000H0z"/>
+  <g filter="url(#pressed)" opacity=".68" stroke="#85866F" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1295 103c-194 203-225 431-531 660-118 88-245 132-437 194" stroke-width="17"/>
+    <path d="m892 490 196-66m-271 176 205 14m-327 140 166 75m478-673-130 19m-83 188 190 85" stroke-width="12"/>
+  </g>
+  <g filter="url(#pressed)" opacity=".74" fill="#D6D4C1">
+    <ellipse cx="1127" cy="261" rx="124" ry="40" transform="rotate(-22 1127 261)"/>
+    <ellipse cx="1211" cy="318" rx="112" ry="38" transform="rotate(35 1211 318)"/>
+    <ellipse cx="1114" cy="364" rx="118" ry="40" transform="rotate(96 1114 364)"/>
+    <ellipse cx="773" cy="687" rx="118" ry="37" transform="rotate(-33 773 687)"/>
+    <ellipse cx="832" cy="761" rx="112" ry="36" transform="rotate(31 832 761)"/>
+  </g>
+  <path fill="#fff" filter="url(#grain)" d="M0 0h1600v1000H0z"/>
+</svg>

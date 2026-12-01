@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="80" y1="66" x2="1510" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F0ED"/>
+      <stop offset=".51" stop-color="#F9F7F4"/>
+      <stop offset="1" stop-color="#E9E8E3"/>
+    </linearGradient>
+    <radialGradient id="petal">
+      <stop stop-color="#FFF" stop-opacity=".92"/>
+      <stop offset=".42" stop-color="#E5C0BE" stop-opacity=".94"/>
+      <stop offset=".8" stop-color="#D2A09D" stop-opacity=".78"/>
+      <stop offset=".96" stop-color="#C89A98" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#D6D9D0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".74" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .1"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <path fill="url(#wash)" d="M0 0h1600v1000H0z"/>
+  <g filter="url(#soft)" opacity=".8">
+    <ellipse cx="491" cy="343" rx="188" ry="288" transform="rotate(-28 491 343)" fill="url(#petal)"/>
+    <ellipse cx="659" cy="448" rx="204" ry="280" transform="rotate(43 659 448)" fill="url(#petal)"/>
+    <ellipse cx="475" cy="611" rx="192" ry="287" transform="rotate(131 475 611)" fill="url(#petal)"/>
+    <ellipse cx="1096" cy="275" rx="183" ry="268" transform="rotate(18 1096 275)" fill="url(#petal)"/>
+    <ellipse cx="1222" cy="503" rx="203" ry="272" transform="rotate(81 1222 503)" fill="url(#petal)"/>
+    <ellipse cx="1018" cy="676" rx="176" ry="249" transform="rotate(143 1018 676)" fill="url(#petal)"/>
+  </g>
+  <g filter="url(#soft)" opacity=".24" fill="#C9CFC4">
+    <circle cx="181" cy="193" r="118"/>
+    <circle cx="1412" cy="819" r="164"/>
+    <circle cx="850" cy="171" r="101"/>
+  </g>
+  <path fill="#fff" filter="url(#grain)" d="M0 0h1600v1000H0z"/>
+</svg>

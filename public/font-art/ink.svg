@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="100" y1="40" x2="1500" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3EDE3"/>
+      <stop offset=".5" stop-color="#F8F6F0"/>
+      <stop offset="1" stop-color="#E9DFD1"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .1"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <path fill="url(#wash)" d="M0 0h1600v1000H0z"/>
+  <g filter="url(#soft)" opacity=".54">
+    <path d="M-80 682C197 621 241 274 542 288c179 9 170 187 371 145 179-38 222-217 459-239 104-10 173 35 288 74v558H-80V682Z" fill="#C3A78B"/>
+    <path d="M-80 154c246 121 341 202 515 120 167-79 255-138 393-77 176 77 176 209 357 201 165-7 244-157 495-139v741H-80V154Z" fill="#CEC6B5"/>
+  </g>
+  <g filter="url(#soft)" opacity=".34" stroke="#62594D" stroke-linecap="round">
+    <path d="M155 830c240-122 360-278 558-421 174-125 286-225 490-251" stroke-width="29"/>
+    <path d="M672 430c79-126 108-227 131-385m18 370c153-49 270-40 423-11" stroke-width="17"/>
+  </g>
+  <path fill="#fff" filter="url(#grain)" d="M0 0h1600v1000H0z"/>
+</svg>

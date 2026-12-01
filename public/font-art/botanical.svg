@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="120" y1="80" x2="1460" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9EEE6"/>
+      <stop offset=".52" stop-color="#F4F4EF"/>
+      <stop offset="1" stop-color="#DEE6DD"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#FFF" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <path fill="url(#wash)" d="M0 0h1600v1000H0z"/>
+  <ellipse cx="820" cy="480" rx="720" ry="520" fill="url(#light)"/>
+  <g filter="url(#soft)" opacity=".88" stroke="#72876E" stroke-width="24">
+    <path d="M-70 920C300 670 350 370 460 80m-165 620 280-86m-190-91 286-120m-230 7 211-234"/>
+    <path d="M1670 970c-310-210-394-444-525-835m252 602-295-83m218-102-283-104m205 13-174-265"/>
+  </g>
+  <g filter="url(#soft)" opacity=".88" fill="#D9E3D3">
+    <ellipse cx="393" cy="377" rx="93" ry="38" transform="rotate(-32 393 377)"/>
+    <ellipse cx="485" cy="340" rx="89" ry="34" transform="rotate(22 485 340)"/>
+    <ellipse cx="456" cy="440" rx="101" ry="39" transform="rotate(75 456 440)"/>
+    <ellipse cx="1176" cy="302" rx="102" ry="39" transform="rotate(-20 1176 302)"/>
+    <ellipse cx="1268" cy="365" rx="92" ry="36" transform="rotate(42 1268 365)"/>
+    <ellipse cx="1184" cy="414" rx="91" ry="36" transform="rotate(105 1184 414)"/>
+    <ellipse cx="312" cy="756" rx="80" ry="30" transform="rotate(27 312 756)"/>
+    <ellipse cx="1285" cy="758" rx="88" ry="34" transform="rotate(-36 1285 758)"/>
+  </g>
+  <path fill="#fff" filter="url(#grain)" d="M0 0h1600v1000H0z"/>
+</svg>
